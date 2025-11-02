@@ -1,0 +1,17 @@
+{
+  "name": "main",
+  "version": "0.1.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "dev": "wait-on tcp:3000 http://localhost:5173 && electron .",
+    "build": "node build.js",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^31.2.1"
+  },
+  "devDependencies": {
+    "wait-on": "^8.0.0"
+  }
+}

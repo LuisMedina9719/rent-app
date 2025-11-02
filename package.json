@@ -1,0 +1,20 @@
+{
+  "name": "renta-boilerplate-webpack",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n BACKEND,RENDERER,ELECTRON -c green,yellow,blue \"cross-env DATA_DIR=./data npm run dev -w apps/backend\" \"npm run dev -w apps/renderer\" \"cross-env WEB_DEV_SERVER_URL=http://localhost:5173 npm run dev -w apps/main\"",
+    "build": "npm run build -w apps/backend && npm run build -w apps/renderer && npm run build -w apps/main",
+    "start": "npm run start -w apps/main"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "cross-env": "^7.0.3",
+    "wait-on": "^8.0.0"
+  },
+  "overrides": { "tailwindcss": "3.4.13" }
+
+}

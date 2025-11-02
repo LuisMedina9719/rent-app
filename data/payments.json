@@ -1,0 +1,17 @@
+{
+  "payments": [
+    {
+      "id": "p1",
+      "tenantId": 19744208,
+      "month": "2025-09",
+      "amount": 180000,
+      "paidAt": "2025-09-05T12:00:00.000Z",
+      "note": "pago parcial",
+      "allocations":[
+        {"debtId":"d1", "itemCode": "rent", "amount": 150000},
+        {"debtId":"d1", "itemCode": "electricity", "amount": 30000}
+      ],
+      "createdBy": "UI" 
+    }
+  ]
+}

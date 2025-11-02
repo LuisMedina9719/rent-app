@@ -1,0 +1,18 @@
+{
+  "debts": [
+    {
+      "id": "d1",
+      "tenantdId":"19744208",
+      "month": "2025-09",
+      "items":[
+        {"code": "rent", "label": "arriendo", "amount": 150000},
+        {"code": "water", "label": "agua", "amount": 20000},
+        {"code": "electricity", "label": "electricidad", "amount": 50000},
+        {"code": "trash", "label": "basura", "amount": 10000},
+        {"code": "extra", "label": "Extra: reparacion", "amount": 15000}
+      ],
+      "total": 245000,
+      "createdAt": "2025-09-01T10:00:00.000Z"
+    }
+  ]
+}

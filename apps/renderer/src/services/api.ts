@@ -67,6 +67,11 @@ export const api = {
     list: () => get<Payment[]>('/payments'),
     create: (dto: { tenantId: string; amount: number; month: string }) => post<Payment>('/payments', dto),
   },
+  debts: {
+    list: (tenantId?: string, month?: string) => get<any[]>(`/debts${tenantId||month ? '?' + new URLSearchParams({ tenantId: tenantId||'', month: month||''}): ''}`),
+    create: (b: { tenantId:string; month:string; items:{code:string;label:string;amount:number}[]; notes?:string }) => post('/debts', b),
+    outstanding: (tenantId:string, month:string) => get<{ totalDebt:number; totalPaid:number; balance:number }>(`/debts/outstanding?${new URLSearchParams({ tenantId, month })}`)
+  }
 }
 
 // ===== Helpers RUT (front) =====

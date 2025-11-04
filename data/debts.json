@@ -2,17 +2,67 @@
   "debts": [
     {
       "id": "d1",
-      "tenantdId":"19744208",
+      "tenantRUT": 19744208,
       "month": "2025-09",
-      "items":[
-        {"code": "rent", "label": "arriendo", "amount": 150000},
-        {"code": "water", "label": "agua", "amount": 20000},
-        {"code": "electricity", "label": "electricidad", "amount": 50000},
-        {"code": "trash", "label": "basura", "amount": 10000},
-        {"code": "extra", "label": "Extra: reparacion", "amount": 15000}
-      ],
-      "total": 245000,
-      "createdAt": "2025-09-01T10:00:00.000Z"
+      "items": [
+        {
+          "code": "rent",
+          "label": "arriendo",
+          "amount": 150000
+        },
+        {
+          "code": "water",
+          "label": "agua",
+          "amount": 20000
+        },
+        {
+          "code": "electricity",
+          "label": "electricidad",
+          "amount": 50000
+        },
+        {
+          "code": "trash",
+          "label": "basura",
+          "amount": 10000
+        },
+        {
+          "code": "extra",
+          "label": "Extra: reparacion",
+          "amount": 15000
+        }
+      ]
+    },
+    {
+      "id": "dcc19854-9bbb-49bd-b23b-6ca7cb5ca9fd",
+      "tenantRUT": 7645479,
+      "month": "2025-09",
+      "items": [
+        {
+          "code": "rent",
+          "label": "arriendo",
+          "amount": 100000
+        },
+        {
+          "code": "water",
+          "label": "agua",
+          "amount": 20000
+        },
+        {
+          "code": "electricity",
+          "label": "electricidad",
+          "amount": 30000
+        },
+        {
+          "code": "trash",
+          "label": "basura",
+          "amount": 0
+        },
+        {
+          "code": "extra",
+          "label": "Extra: Arreglo electricidad",
+          "amount": 20000
+        }
+      ]
     }
   ]
 }

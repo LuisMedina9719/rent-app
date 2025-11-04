@@ -101,14 +101,8 @@ export class PaymentsService {
     const tenantPayments = payments.payments.filter(
       (p) => p.tenantRUT === Number(tenantId) && p.month === month
     );
-
+    console.log(tenantDebts)
     return calcOutstanding(tenantDebts, tenantPayments);
   }
 
-  async totalPaidForTenantMonth(tenantId: string, month: string) {
-    const store = await this.db.read();
-    return store.payments
-      .filter((p) => p.tenantRUT === Number(tenantId) && p.month === month)
-      .reduce((s, p) => s + (p.amount || 0), 0);
-  }
 }
